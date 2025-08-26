@@ -1,0 +1,21 @@
+# Maven
+/target/
+*.log
+hs_err_pid*
+.DS_Store
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# OS files
+Thumbs.db
